@@ -1,5 +1,11 @@
 @import "tailwindcss";
 
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 /* ベース設定 */
 html, body {
   height: 100%;
@@ -25,6 +31,7 @@ a:hover {
 
 /* コンテナ */
 .container {
+  width: 100%;
   max-width: 800px;
   margin: 0 auto;
   padding: 2rem;
@@ -466,4 +473,24 @@ aside a:hover {
   border-color: #9ca3af;
   transform: translateY(-1px);
   text-decoration: none;
+}
+
+@media (max-width: 480px) {
+  .footer {
+    padding-left: 0.25rem;
+    padding-right: 0.25rem;
+  }
+
+  .footer-inner {
+    width: 100%;
+    gap: 0.5rem;
+    padding-left: 0.25rem !important;
+    padding-right: 0.25rem !important;
+    font-size: 0.75rem;
+  }
+
+  .footer-inner > div:last-child {
+    gap: 0.5rem;
+    margin-left: 0 !important;
+  }
 }

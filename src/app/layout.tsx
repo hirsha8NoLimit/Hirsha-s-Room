@@ -17,7 +17,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
 
         {/* メインとサイドバーを横並びに */}
         <div className="layout-row flex-1 flex">
-          <main className="container flex-1 min-h-0 pb-24" style={{ flex: 1, paddingRight: "2rem" }}>
+          <main className="container flex-1 min-h-0 pb-24">
             {children}
           </main>
         </div>
