@@ -1,0 +1,7 @@
+{
+  "home": {
+    "title": "ようこそ！",
+    "description": "これは Next.js + TypeScript で作ったシンプルなブログです。",
+    "blogLink": "ブログを見る →"
+  }
+}

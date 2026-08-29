@@ -1,0 +1,7 @@
+{
+  "home": {
+    "title": "Welcome!",
+    "description": "This is a simple blog built with Next.js + TypeScript.",
+    "blogLink": "View Blog →"
+  }
+}
