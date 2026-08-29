@@ -1,36 +1,101 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Hirsha's Room
+
+Next.js / TypeScript / Tailwind CSS で制作した個人ブログ・ポートフォリオサイトです。
+
+技術記事を中心に、趣味の記事や個人で制作したアプリ・Webサイトなどを掲載しています。
+
+## Features
+
+- Markdownによるブログ記事管理
+- カテゴリ別の記事絞り込み
+- 動的ルーティングによる記事ページ生成
+- レスポンシブ対応
+- Worksページによる制作物紹介
+- 日本語 / 英語の表示切り替え
+
+## Tech Stack
+
+- Next.js
+- React
+- TypeScript
+- Tailwind CSS
+- Markdown
+- gray-matter
+- marked
+
+## Screenshot
+
+![Hirsha's Room](public/images/works/hirsha-dev.png)
+
+## Pages
+
+### Blog
+
+Markdownファイルから記事を読み込み、記事一覧・カテゴリ絞り込み・記事詳細ページを表示します。
+
+### About
+
+サイトやプロフィールについて紹介するページです。
+
+### Works
+
+個人で制作したWebサイトやアプリを紹介しています。
+
+現在掲載している制作物：
+
+- Hirsha's Room
+- RussianWords
+
+## Project Structure
+
+```text
+src/
+├── app/
+│   ├── about/
+│   ├── blog/
+│   └── works/
+├── components/
+├── posts/
+├── styles/
+└── types/
+
+public/
+└── images/
+```
+
+ブログ記事は `src/posts/` 配下のMarkdownファイルで管理しています。
 
 ## Getting Started
 
-First, run the development server:
+リポジトリをクローンします。
+
+```bash
+git clone https://github.com/hirsha8NoLimit/Hirsha-s-Room.git
+cd Hirsha-s-Room
+```
+
+依存パッケージをインストールします。
+
+```bash
+npm install
+```
+
+開発サーバーを起動します。
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+ブラウザで `http://localhost:3000` を開きます。
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+本番用ビルド：
 
-## Learn More
+```bash
+npm run build
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Author
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+GitHub: hirsha8NoLimit
