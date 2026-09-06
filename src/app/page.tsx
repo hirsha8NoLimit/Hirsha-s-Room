@@ -27,7 +27,7 @@ export default function HomePage() {
         {/* Next.jsのLinkを使い、ページ全体を再読み込みせずBlogページへ遷移する */}
         <Link
           href="/blog"
-          className="btn px-4 py-2 bg-blue-500 text-white rounded hover:bg-blue-600"
+          className="inline-block rounded bg-blue-500 px-4 py-2 !text-white no-underline hover:bg-blue-600 hover:no-underline"
         >
           {t("home.blogLink")}
         </Link>

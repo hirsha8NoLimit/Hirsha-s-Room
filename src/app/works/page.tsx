@@ -87,13 +87,13 @@ export default function WorksPage() {
           </article>
           {/* Global Outage Map */}
           <article className="rounded-2xl border border-gray-200 bg-white p-6">
-            <div className="mb-5 h-52 overflow-hidden rounded-xl border border-gray-200 bg-gray-50">
+            <div className="mb-5 overflow-hidden rounded-xl border border-gray-200 bg-gray-50">
               <Image
                 src="/images/works/global-outage-map.png"
                 alt="Global Outage Mapのスクリーンショット"
                 width={1200}
                 height={750}
-                className="h-full w-full object-contain"
+                className="h-auto w-full"
               />
             </div>
 
